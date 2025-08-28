@@ -1,0 +1,161 @@
+body{
+    background-color: #F7EBDD;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.title{
+    text-align: center;
+
+    margin: auto;
+    margin-top: 60px;
+    border-bottom: dashed 2px  rgb(53, 46, 40);
+    width: 90%;
+    h1{
+        width: fit-content;
+        margin: auto;
+        font-size: 50px;
+        position: relative;
+        margin-bottom: 60px;
+        z-index: 9;
+        font-family: "Pacifico", cursive;
+        font-weight: 500;
+        line-height: 60px;
+        color: rgb(53, 46, 40);
+    }
+}
+.title h1::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    background-color: #FEC160;
+    right: 0;
+    z-index: -9;
+    bottom: 0;
+    top: 40px;
+    transition: .4s;
+}
+h1:hover::before{
+    top: 20px;
+}
+div{
+    width: 88%;
+    margin: auto;
+    h2{
+    text-align: center;
+    color: #3ea55a;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Righteous", sans-serif;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    }
+    .label{
+        text-align: start;
+        margin-bottom: 10px;
+        margin-top: 30px;
+        font-family: "PT Sans Caption", sans-serif;
+        font-size: 16px;
+            font-weight: 600;
+            color: 
+        rgb(33, 37, 41);
+    }
+    input{
+        width: 100%;
+        font-family: "PT Sans Caption", sans-serif;
+        font-size: 16px;
+            font-weight: 400;
+        border-radius: 6px;
+        border: 1px solid;
+        height: 38px;
+        font-family: "PT Sans Caption", sans-serif;
+    }
+    
+}
+.button{
+    padding:7px 50px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    font-family: "PT Sans Caption", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    background-color:#2d9449;
+    border: 0 solid;
+    transition: .3s;
+}
+.button:hover{
+    background-color:#BB411F;
+}
+.text-center{
+        border-bottom: dashed 2px  rgb(53, 46, 40) ;
+
+}
+.table{
+    width: 100%;
+    text-align: center !important;
+    background-color: white;
+        border-collapse: collapse;
+            display: table;
+                box-sizing: border-box;
+}
+.tbody{
+    font-family: "PT Sans Caption", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(33, 37, 41);
+    }
+.thead tr{
+    th{
+        font-family: "PT Sans Caption", sans-serif;
+        font-size: 16px;
+       font-weight: 700;
+        color: 
+        rgb(33, 37, 41);
+            padding: .5rem .5rem;
+        }
+}
+
+tbody tr{
+    td{
+        padding: .5rem .5rem;
+border-top: 1px solid #ccc;
+}
+}
+.vis{
+    background-color: #9baf33;
+    font-family: "PT Sans Caption", sans-serif;
+        font-weight: 500;
+        color: white;
+        font-size: 16px;
+        margin: 90px !important;
+        padding: 7px 13px;
+        border-radius: 6px;
+        border: 1px solid #9baf33 ;
+        transition: .3s;
+}
+.vis:hover{
+border: 1px solid rgb(33, 37, 41) ;
+background-color: #8A9D22;
+
+}
+.del{
+    background-color: #f31a3F;
+    font-family: "PT Sans Caption", sans-serif;
+        font-weight: 500;
+        color: white;
+        font-size: 16px;
+        padding: 7px 13px;
+        border-radius: 6px;
+        border: 1px solid #f31a3F ;
+        transition: .3s;
+}
+.del:hover{
+border: 1px solid rgb(33, 37, 41) ;
+background-color: #D2091F;
+}
+div input:focus{
+
+    outline: none; 
+    box-shadow:  0 0 1px 4px #F2C0B8;          
+}
